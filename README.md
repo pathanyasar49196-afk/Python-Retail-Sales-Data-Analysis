@@ -98,3 +98,37 @@ Dataset License: Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 This project demonstrates practical data analysis, statistical analysis, visualization, and business problem-solving skills using Python.
 
+## Data Visualizations
+
+### Monthly Revenue Trend
+![Monthly Revenue Trend](Visualizations/Monthly_Revenue_Trend.png)
+
+### Top 10 Products by Revenue
+![Top Products](Visualizations/Top_10_Products.png)
+
+### Country-wise Revenue
+![Country Revenue](Visualizations/Country_Revenue.png)
+
+### Top 10 Customers
+![Top Customers](Visualizations/Top_10_Customers.png)
+
+### Peak Sales Time
+![Sales Heatmap](Visualizations/Sales_Heatmap.png)
+
+### Order Value Distribution
+![Order Value Distribution](Visualizations/Order_Value_Distribution.png)
+
+### Repeat Customer Analysis
+![Repeat Customers](Visualizations/Repeat_Customers.png)
+
+### Customer Revenue Comparison
+![Customer Revenue](Visualizations/Customer_Revenue.png)
+
+### Order Cancellation Analysis
+![Cancellation Rate](Visualizations/Cancellation_Rate.png)
+
+### Customer Segmentation
+![Customer Segmentation](Visualizations/Customer_Segmentation.png)
+
+### Customer Spending Distribution
+![Spending Distribution](Visualizations/Spending_Distribution.png)
